@@ -1,0 +1,65 @@
+function showReminders() {
+  document.getElementById("output").innerHTML = `
+    <h2>My Reminders</h2>
+    <input id="reminderInput" placeholder="Enter your reminder">
+    <button onclick="addReminder()">Save Reminder</button>
+    <ul id="reminderList"></ul>
+  `;
+}
+
+function addReminder() {
+  const input = document.getElementById("reminderInput");
+  const value = input.value.trim();
+
+  if (!value) {
+    alert("Please enter a reminder!");
+    return;
+  }
+
+  const list = document.getElementById("reminderList");
+  const item = document.createElement("li");
+  item.textContent = value;
+  list.appendChild(item);
+  input.value = "";
+}
+
+function explainSomething() {
+  document.getElementById("output").innerHTML = `
+    <h2>Explain This</h2>
+    <p>Choose a topic you need help understanding.</p>
+    <button onclick="showExplanation()">Explain a Digital Message</button>
+  `;
+}
+
+function showExplanation() {
+  document.getElementById("output").innerHTML = `
+    <h2>Simple Explanation</h2>
+    <p>A digital message is information sent using a phone or computer.</p>
+    <p>In Tamil: டிஜிட்டல் செய்தி என்பது கைபேசி
+    அல்லது கணினி மூலம் அனுப்பப்படும் தகவல்.</p>
+  `;
+}
+
+function showHelp() {
+  document.getElementById("output").innerHTML = `
+    <h2>Family Help</h2>
+    <p>Need assistance? Select the button below.</p>
+    <button onclick="requestHelp()">Request Help</button>
+  `;
+}
+
+function requestHelp() {
+  document.getElementById("output").innerHTML = `
+    <h2>Help Request</h2>
+    <p>Your demo help request has been prepared.</p>
+    <p>This prototype does not send a real message.</p>
+  `;
+}
+
+function toggleLanguage() {
+  document.getElementById("output").innerHTML = `
+    <h2>Language Support</h2>
+    <p>வணக்கம்! உங்களுக்கு இன்று எப்படி உதவலாம்?</p>
+    <p>Welcome! How can I help you today?</p>
+  `;
+}
