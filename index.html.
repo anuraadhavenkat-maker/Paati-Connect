@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paati Connect</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Paati Connect</h1>
+    <p>Simple technology for everyday life</p>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <h2>Vanakkam!</h2>
+      <p>How can I help you today?</p>
+    </section>
+
+    <section class="features">
+      <button onclick="showReminders()">My Reminders</button>
+      <button onclick="explainSomething()">Explain This</button>
+      <button onclick="showHelp()">Family Help</button>
+      <button onclick="toggleLanguage()">Tamil / English</button>
+    </section>
+
+    <section id="output" aria-live="polite">
+      <p>Choose a feature to get started.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Paati Connect - Accessible by design</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
