@@ -1,0 +1,7 @@
+services:
+  paati-connect:
+    build: .
+    container_name: paati-connect
+    ports:
+      - "3000:80"
+    restart: unless-stopped
